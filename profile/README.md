@@ -52,6 +52,14 @@ Our products are not isolated tools — they are connected into one ecosystem, s
 - **[TON-token-purchase-script](https://github.com/TegroTON/TON-token-purchase-script)** — PHP token-sale / fiat on-ramp script with Tegro Money webhooks. `PHP`
 - **[Payment-System-WebViewSample-WebViewApp-Android](https://github.com/TegroTON/Payment-System-WebViewSample-WebViewApp-Android)** — Android WebView payment integration sample. `Kotlin`
 
+### 🛡️ Security & AI agents
+> Skills and agents for AI coding assistants.
+
+- **[tegro-payment-guard](https://github.com/TegroTON/tegro-payment-guard)** — AI agents and a skill that protect payment code: webhooks, TON & USDT deposits, withdrawals. Also on [Hugging Face](https://huggingface.co/datasets/Tegro/payment-guard). `Python`
+- **[tegro-money-mcp](https://github.com/TegroTON/tegro-money-mcp)** — read-only MCP server for the Tegro.Money API.
+- **[tegro-money-skill](https://github.com/TegroTON/tegro-money-skill)** — the same as an agent skill.
+- **[tegro-finance-mcp](https://github.com/TegroTON/tegro-finance-mcp)** — MCP server for the Tegro Finance DEX on TON.
+
 ### 👛 Wallet
 - **[Telegram-Cryptocurrency-Wallet-TON-Kotlin](https://github.com/TegroTON/Telegram-Cryptocurrency-Wallet-TON-Kotlin)** — non-custodial wallet Telegram bot: coins, jettons, NFT, crypto checks. `Kotlin`
 
